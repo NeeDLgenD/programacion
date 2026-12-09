@@ -1,0 +1,14 @@
+# Entornos virtuales
+.venv/
+
+# Archivos generados por Python
+__pycache__/
+*.pyc
+
+# Configuración personal de PyCharm
+.idea/
+
+# Contraseñas, claves y archivos privados
+.env
+*.key
+*.pem
