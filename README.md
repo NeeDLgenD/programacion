@@ -6,7 +6,7 @@
 
 ## Descripción
 
-Este repositorio contiene los ejercicios prácticos realizados durante las unidades 1 y 2 del módulo de Programación.
+Este repositorio contiene los ejercicios prácticos realizados durante las unidades 1, 2 y 3 del módulo de Programación. Esta versión incorpora los cambios directamente en la rama principal.
 
 
 ## Estructura del proyecto
