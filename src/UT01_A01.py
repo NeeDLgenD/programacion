@@ -49,3 +49,5 @@ if __name__ == "__main__":
     area = math.pi * RADIO ** 2
     print("Área:", area)
 ```
+
+# Modificación para comprobar las diferencias de Git
