@@ -51,3 +51,10 @@ y de la unidad 2
 python src/UT02_A01.py
 ```
 Para ejecutar otro ejercicio, hay sustituir el nombre del archivo por el correspondiente.
+
+## Entorno de desarrollo
+
+- Editor: VS Codium
+- Lenguaje: Python
+- Control de versiones: Git
+- Repositorio remoto: GitHub
