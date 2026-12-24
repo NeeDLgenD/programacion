@@ -58,3 +58,7 @@ Para ejecutar otro ejercicio, hay sustituir el nombre del archivo por el corresp
 - Lenguaje: Python
 - Control de versiones: Git
 - Repositorio remoto: GitHub
+
+## Conclusión
+
+Este repositorio permite organizar y mantener un historial de los ejercicios realizados durante el módulo de Programación.
